@@ -1,0 +1,8 @@
+[package]
+name = "rusted-pack-core"
+version = "0.0.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "7z and zip container parsing for rusted-pack"
+
+[dependencies]
