@@ -1,0 +1,3 @@
+[workspace]
+resolver = "2"
+members = ["crates/rusted-pack-core", "crates/rusted-pack-cli"]
